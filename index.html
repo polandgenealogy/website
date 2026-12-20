@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Polish version: pl.html -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galician Genealogy Research</title>
+<meta name="claude:search" content="A one-page genealogy research website for a Poland-based genealogist offering parish record searches, record translations, direct-line reports and house and land history from historical maps. Visitors read the services and fixed prices, see four example research stories, and prepare a free research assessment request by email. It opens with a real historical cadastral map with one house circled.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600;7..72,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1a24);--ink:light-dark(#16222e,#e8eef3);--soft:light-dark(#4a5a68,#a9b8c4);
+--deep:#1f4d2b;--deepink:#eef3f7;--red:light-dark(#c2410c,#ff9a5a);--field:light-dark(#f4e7b0,#3a3420);
+--line:light-dark(#d9dee3,#2a3a48);--card:light-dark(#f5f7f9,#162430)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Literata,Georgia,serif;line-height:1.1;margin:0 0 .5em}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:21px}
+p{margin:0 0 1em;max-width:68ch}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+nav .in{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+nav b{font-family:Literata,serif;font-size:18px;margin-right:auto}
+nav a{text-decoration:none;font-weight:600;font-size:15px;color:var(--soft)}
+nav a:hover{color:var(--red)}
+.hero{position:relative;padding:0;background:#e9e1c4;min-height:min(78vh,640px);display:grid}
+.hero img{grid-area:1/1;width:100%;height:100%;min-height:min(78vh,640px);object-fit:cover;object-position:72% 66%;display:block}
+.hero .card{grid-area:1/1;align-self:center;justify-self:start;margin:24px max(5vw,16px);max-width:560px;background:var(--bg);padding:clamp(22px,3vw,40px);border-radius:6px;box-shadow:0 10px 40px #0003}
+.hero .card p{color:var(--soft)}
+.cap{grid-area:1/1;align-self:end;justify-self:end;margin:10px 16px;font-size:13px;color:#4a4330;background:#fffc;padding:2px 8px;border-radius:3px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:4px;background:var(--red);color:#fff;font-weight:700;text-decoration:none;border:0;font:inherit;font-weight:700;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:28px;margin-top:24px}
+.facts div{border-top:3px solid var(--ink);padding-top:10px}
+.facts strong{display:block;font-family:Literata,serif;font-size:22px}
+.deep{background:var(--deep);color:var(--deepink)}
+.deep p,.deep li{color:#c9d6e0}
+.pk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:2px;margin-top:28px;background:#ffffff22}
+.pk div{background:var(--deep);padding:24px 22px}
+.pk .price{font-family:Literata,serif;font-size:34px;color:#fff;margin:4px 0 8px}
+.pk .top{background:#2d6a3c}
+.pk .tag{font-size:14px;color:#ffd27a;font-weight:700}
+.pk ul{padding-left:18px;margin:0}
+.note{margin-top:24px;font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:20px;margin-top:24px;counter-reset:s}
+.steps div{counter-increment:s}
+.steps div::before{content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--red);color:#fff;font:700 20px Literata,serif;margin-bottom:10px}
+.stories{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px;margin-top:24px}
+.story{background:var(--card);border-radius:6px;padding:24px}
+.story .pkg{font-size:14px;font-weight:700;color:var(--red)}
+.story dl{margin:0}.story dt{font-weight:700;margin-top:10px}.story dd{margin:0}
+.line{display:flex;flex-direction:column;gap:6px;margin-top:12px}
+.line span{background:var(--field);padding:6px 10px;border-radius:3px;font-size:15px}
+.line span:last-child{background:var(--red);color:#fff}
+.honest{font-size:15px;color:var(--soft);margin-top:18px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:40px;align-items:start}
+form{display:grid;gap:12px}
+label{font-weight:600;font-size:15px;display:grid;gap:4px}
+input,textarea{font:16px/1.4 inherit;font-family:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink);width:100%}
+textarea{min-height:90px}
+pre{white-space:pre-wrap;background:var(--card);padding:16px;border-radius:6px;font:15px/1.5 "Source Sans 3",sans-serif;margin:0}
+.mail{font-size:20px;font-weight:700;word-break:break-all}
+#ok{font-size:15px;color:var(--red);min-height:1.4em}
+footer{background:var(--deep);color:#c9d6e0;font-size:15px}
+@media(prefers-reduced-motion:no-preference){a,.btn{transition:color .15s,background .15s}}
+</style>
+</head>
+<body>
+<nav><div class="in"><b>Galician Genealogy &amp; Ancestry – Poland<br><small style="font:600 14px Source Sans 3,sans-serif;color:var(--soft)">Polish ancestry research by Agnieszka</small></b><a href="#services">Services</a><a href="#how">How it works</a><a href="#stories">Examples</a><a href="#contact">Free assessment</a><a href="pl.html" lang="pl" hreflang="pl">Polski</a></div></nav>
+
+<header class="hero" id="top">
+<img src="hero.jpg" alt="Historical cadastral map of Polna with house no. 50 circled by the Bugajanka stream">
+<span class="cap">Polna, house no. 50 (circled) on a historical cadastral map. Archiwum Państwowe w Przemyślu</span>
+<div class="card">
+<h1>Polish genealogy research: find your ancestors, house number by house number</h1>
+<p>I look for every document that survives about your family in Poland: parish books, civil, emigration and military records, old court books, newspapers and obituaries, graves and old photographs. I translate Latin, Polish and Russian (Cyrillic) records into clear English and send you a written report with copies of everything I find.</p>
+<div class="row"><a class="btn" href="#contact">Request a free assessment</a><a class="btn alt" href="#services">See prices</a></div>
+</div>
+</header>
+
+<section class="band" id="about"><div class="in">
+<h2>A researcher who works next to the archives</h2>
+<p>My name is Agnieszka. I live in south-eastern Poland, in what was once Galicia. I research family history in Polish parishes, archives, libraries and cemeteries. I read the old books, find the house your family lived in on historical maps, and explain what each record says in plain English. I also look at the bigger picture: the history of the village and the family, and the role your ancestors played in their community. I work mainly for clients abroad. My specialty is Galicia, the south-eastern part of Poland and of East-Central Europe, and I research across all of Poland.</p>
+<div class="facts">
+<div><strong>Galicia specialist</strong>Galicia, with research across all of Poland</div>
+<div><strong>Latin, Polish, Cyrillic</strong>Records translated word for word, with the original image beside the translation</div>
+<div><strong>Fixed prices</strong>You get a written quote before you pay anything. No hourly billing, no surprises</div>
+<div><strong>English and Polish</strong>You write to me in English; I deal with Polish archives and parishes for you</div>
+</div>
+</div></section>
+
+<section class="band deep" id="services"><div class="in">
+<h2>Services and fixed prices</h2>
+<p>Prices are in US dollars. The final price for your case is fixed in a written quote after the free assessment, so you always know the total before you agree.</p>
+<div class="pk">
+<div><span class="tag">Start here</span><h3>Record Translation</h3><p class="price">$30–50</p><ul><li>One Latin, Polish or Russian (Cyrillic) record you already have</li><li>Full translation and explanation of names, places and old terms</li></ul></div>
+<div><h3>Ancestor Quick Search</h3><p class="price">$120–170</p><ul><li>One ancestor: baptism, marriage or death record</li><li>Copy of the record with translation</li></ul></div>
+<div><h3>Brick Wall Search</h3><p class="price">$150–250</p><ul><li>When the village or parish is unknown</li><li>I work from emigration papers and family documents to find the place of origin</li></ul></div>
+<div class="top"><span class="tag">Most complete</span><h3>Direct Line Report</h3><p class="price">$600–900</p><ul><li>One line: father's father's father, or mother's mother's mother</li><li>Up to 5 generations, or back to the start of the surviving parish books, whichever comes first</li><li>Family chart, copies and translations of all records</li></ul></div>
+<div class="top"><span class="tag">Beyond the parish books</span><h3>Ancestor Life Story</h3><p class="price">$450–750</p><ul><li>One ancestor or couple, every source that survives</li><li>Civil, emigration and military records, court books, newspapers and obituaries, graves, old photographs</li><li>Their life, work and place in the local community, told in a written report</li></ul></div>
+<div class="top"><span class="tag">The whole story</span><h3>Family Heritage Project</h3><p class="price">from $1,500</p><ul><li>A whole family or line over several generations</li><li>All available documents, translated, with their historical context where possible</li><li>The history of the village and the family, and its place in the local community</li><li>Done in agreed stages: each stage has its own fixed price, and you decide before the next one starts</li></ul></div>
+<div><h3>Collateral lines</h3><p class="price">+$150–250</p><ul><li>Add-on, per generation</li><li>Brothers and sisters of your ancestors and their families</li></ul></div>
+<div><h3>House and Land History</h3><p class="price">+$150–250</p><ul><li>Add-on: your family's house number on historical maps</li><li>Who owned it, how much land, where it stood</li><li>Earlier maps sometimes survive too, so going further back is possible</li></ul></div>
+<div><h3>House History Premium</h3><p class="price">+$300–450</p><ul><li>Everything above, plus a visit to the place today</li><li>Photos of the house site and the village; travel cost quoted separately</li></ul></div>
+<div><h3>Citizenship documents</h3><p class="price">from $400</p><ul><li>Finding and ordering the Polish civil records needed for a citizenship application</li><li>Plus official archive and office fees. Legal representation stays with your lawyer</li></ul></div>
+<div><h3>Something else?</h3><p class="price">Ask me</p><ul><li>Unusual projects get their own fixed quote</li><li>For example: help visiting the places in Poland where your ancestors lived, their churches, cemeteries and local museums</li></ul></div>
+</div>
+<p class="note">The oldest parish books often do not survive. If older records exist for your village, searching them is quoted separately, so a search never runs on without your agreement.</p>
+</div></section>
+
+<section class="band" id="how"><div class="in">
+<h2>How it works: you only pay once you agree</h2>
+<p>To find your family I need everything you already know, even small details. Many clients worry about sending it all before they have agreed to anything. So the order is simple, and you can stop at any step.</p>
+<div class="steps">
+<div><h3>You send what you have</h3>Names, dates, the village if you know it, and photos of any documents. Church and civil records matter most, but so do passenger lists, naturalization papers, military papers, passports, letters and postcards, prayer cards, obituaries, gravestones and family photos.</div>
+<div><h3>Free assessment</h3>I check which parish books and maps exist for your family and tell you honestly what can be found.</div>
+<div><h3>Written fixed quote</h3>One price, the number of generations included, and the delivery date.</div>
+<div><h3>You decide</h3>If you say no, I delete your information and documents. You owe nothing.</div>
+<div><h3>Payment after you accept</h3>Small projects are paid in full; larger ones with 50% up front and 50% on delivery of the report.</div>
+</div>
+<p class="note">Your documents are used only for your research. I never publish or share them, and I don't put living people in any public tree.</p>
+</div></section>
+
+<section class="band" id="stories" style="background:var(--card)"><div class="in">
+<h2>Three examples from one family</h2>
+<p>These stories come from my own research on my own family. They show what each service delivers.</p>
+<div class="stories">
+<div class="story" style="background:var(--bg)"><span class="pkg">Ancestor Quick Search</span><h3>Mary B. and the wrong birthday</h3><dl>
+<dt>Problem</dt><dd>American records gave one date of birth for Mary B., who came through Ellis Island in 1910, lived in Chicago and died there in 1954.</dd>
+<dt>What I did</dt><dd>Found her entry in the Polna baptism book.</dd>
+<dt>Result</dt><dd>Born 6 April 1879 in house no. 50, baptized two days later on 8 April. The US papers had recorded the baptism date as her birthday.</dd>
+<dt>What the family gained</dt><dd>The correct date, her parents' names and the house number, which opened the next two stories.</dd></dl></div>
+<div class="story" style="background:var(--bg)"><span class="pkg">House and Land History</span><h3>House no. 50 in Polna</h3><dl>
+<dt>Problem</dt><dd>For years the family lived in house no. 50. Later the village houses were renumbered, and suddenly the next generations appeared under a different house number. The trail seemed to break.</dd>
+<dt>What I did</dt><dd>Located no. 50 on a historical cadastral map and in its land registers, then compared the parish books with later maps to connect the old and the new house numbers.</dd>
+<dt>Result</dt><dd>No. 50 belonged to Józef B., a smallholder with about 6 morgs (3.4 hectares) of land by the Bugajanka stream: arable fields, meadows, an orchard and a small wood. The broken trail was joined again.</dd>
+<dt>What the family gained</dt><dd>A map of the farm, its fields and crops, and the real story of where the family lived.</dl></div>
+<div class="story" style="background:var(--bg)"><span class="pkg">Family Heritage Project</span><h3>Moved away for a reservoir</h3><dl>
+<dt>Problem</dt><dd>My grandmother's family lived in Kluszkowce until plans for the Czorsztyn reservoir forced them to resettle about 100 km away. In the new place the trail breaks: the records there say nothing about where the family came from.</dd>
+<dt>What I did</dt><dd>Matched records from the old and the new parish, and family memories, to prove they were the same people.</dd>
+<dt>Result</dt><dd>One continuous family story across two places, stitched back together.</dd></dl></div>
+<div class="story" style="background:var(--bg)"><span class="pkg">Direct Line Report</span><h3>Back to the first parish book</h3><dl>
+<dt>Problem</dt><dd>The family wanted to know how far back the B. line goes.</dd>
+<dt>Result</dt><dd>Four generations, ending where the records end:</dd></dl>
+<div class="line"><span>Mary B., born 1879</span><span>Andrzej B., 1839–1917</span><span>Józef B., 1809–1885</span><span>Wawrzyniec B., about 1757–1838, married 1787</span></div>
+<p class="honest" style="margin-top:10px">The surviving parish books end there, so Wawrzyniec is the oldest ancestor proven so far. Research in other archives continues, and such searches often take a line further back.</p></div>
+</div>
+</div></section>
+
+<section class="band" id="contact"><div class="in two">
+<div>
+<h2>Request a free assessment</h2>
+<p>Fill in what you know. The page turns it into an email for you to send. Leave blank anything you don't know.</p>
+<p>Email me directly:</p>
+<p class="mail">info@genealogypoland.com</p>
+<div class="row"><button class="btn alt" id="cpm" type="button">Copy email address</button></div>
+<p style="margin-top:22px">Join my free Facebook group about Polish and Galician ancestry:</p>
+<div class="row"><a class="btn alt" href="https://www.facebook.com/groups/1165302233094290/" target="_blank" rel="noopener">Join the Facebook group</a></div>
+<p class="note">Attach photos of your documents to the email; phone photos are fine.</p>
+</div>
+<div>
+<form id="f">
+<label>Your name<input id="n" autocomplete="name"></label>
+<label>Ancestor's full name<input id="a" placeholder="e.g. Mary B."></label>
+<label>Approximate year of birth<input id="y" inputmode="numeric"></label>
+<label>Village, parish or region, if known<input id="v" placeholder="e.g. village and parish name"></label>
+<label>Emigration year and destination, if known<input id="e" placeholder="e.g. 1910, Chicago"></label>
+<label>Documents you already have<textarea id="d" placeholder="Church records, passenger lists, naturalization or military papers, letters, obituaries, photos..."></textarea></label>
+<label>What would you like to find out?<textarea id="g"></textarea></label>
+</form>
+<p style="margin:16px 0 6px;font-weight:600">Your email</p>
+<pre id="out"></pre>
+<div class="row"><button class="btn" id="cp" type="button">Copy email text</button><a class="btn alt" id="mt" href="mailto:info@genealogypoland.com">Open in my email app</a></div>
+<p id="ok" aria-live="polite"></p>
+</div>
+</div></section>
+
+<footer class="band"><div class="in">
+<p>Galician Genealogy &amp; Ancestry – Poland · south-eastern Poland · info@genealogypoland.com</p>
+<p>Research in Polish parish books, civil, emigration and military records, court books, newspapers, cemeteries and historical maps. Prices in USD, fixed by written quote.</p>
+</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const L=[["n","My name"],["a","Ancestor"],["y","Born about"],["v","Village / parish"],["e","Emigration"],["d","Documents I have"],["g","What I want to find"]];
+const mk=()=>"Hello Agnieszka,\n\nI would like a free research assessment.\n\n"+L.map(([i,t])=>t+": "+($(i).value.trim()||"not known")).join("\n")+"\n\nI will attach photos of my documents.\n\nThank you";
+const up=()=>{const t=mk();$("out").textContent=t;$("mt").href="mailto:info@genealogypoland.com?subject="+encodeURIComponent("Free research assessment")+"&body="+encodeURIComponent(t)};
+$("f").addEventListener("input",up);$("f").addEventListener("submit",e=>e.preventDefault());up();
+const cp=async(t,m)=>{try{await navigator.clipboard.writeText(t);$("ok").textContent=m}catch(_){$("ok").textContent="Copying is blocked here. Select the text and copy it by hand."}};
+$("cp").addEventListener("click",()=>cp(mk(),"Copied. Paste it into a new email to info@genealogypoland.com and attach your documents."));
+$("cpm").addEventListener("click",()=>cp("info@genealogypoland.com","Email address copied."));
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
